@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prescripto - Doctor Appointment Web App
 
 **Prescripto** is a full-stack web application designed to make healthcare more accessible by simplifying the process of booking doctor appointments. It offers three levels of login: **Patient**, **Doctor**, and **Admin**, each with distinct features tailored to their roles. The app integrates **online payment gateways (Stripe and Razorpay)** to facilitate seamless and secure payments. Built using the **MERN stack** (MongoDB, Express.js, React.js, and Node.js), Prescripto provides an efficient, user-friendly experience for both patients and healthcare providers.
@@ -168,3 +169,7 @@ We welcome contributions! Please feel free to submit issues, fork the repository
 
 ---
 
+=======
+# Prescripto
+Prescripto is a MERN stack-based doctor appointment platform that lets patients book consultations easily and doctors manage their schedules efficiently. With a secure, user-friendly interface, it ensures smooth booking, real-time updates, and a seamless healthcare experience for all users.
+>>>>>>> 5fe22e24945e131d6ffdf0d1b4577f3a7f1ff6f3
